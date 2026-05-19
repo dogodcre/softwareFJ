@@ -1,0 +1,10 @@
+2026-05-19 18:28:24.365980 - Cliente Juan registrado correctamente
+2026-05-19 18:28:24.366581 - Error cliente invalido: El nombre del cliente esta vacio
+2026-05-19 18:28:24.367007 - Servicio de sala creado
+2026-05-19 18:28:24.367497 - Error servicio invalido: El costo del servicio debe ser mayor a cero
+2026-05-19 18:28:24.367900 - Servicio de asesoria creado
+2026-05-19 18:28:24.368299 - Reserva confirmada para Juan Perez
+2026-05-19 18:28:24.369214 - Reserva procesada correctamente para Juan Perez
+2026-05-19 18:28:24.369650 - Error reserva invalida: La duracion debe ser mayor a cero
+2026-05-19 18:28:24.370057 - Reserva cancelada para Juan Perez
+2026-05-19 18:28:24.370536 - Operacion matematica realizada correctamente
